@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pro Features Page</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" xintegrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" xintegrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --brand-primary: #0091ff;
+            --brand-primary-light: #e6f4ff;
+            --brand-icon-bg-transparent: rgba(255, 255, 255, 0.2);
+            --font-primary: 'Inter', sans-serif;
+            --text-muted-light: #f8f9fa;
+            --heading-font-weight: 800;
+        }
+
+        body {
+            font-family: var(--font-primary);
+            overflow-x: hidden;
+        }
+
+        .bg-primary-custom {
+            background-color: var(--brand-primary);
+        }
+
+        .bg-icon-light-blue {
+            background-color: var(--brand-primary-light);
+        }
+
+        .text-primary-custom {
+            color: var(--brand-primary);
+        }
+
+        .bg-icon-trans-white {
+            background-color: var(--brand-icon-bg-transparent);
+        }
+        
+        .text-white-subtle {
+            color: var(--text-muted-light);
+            opacity: 0.9;
+        }
+
+        .display-3 {
+            font-weight: var(--heading-font-weight) !important;
+        }
+
+        .icon-wrapper {
+            width: 48px;
+            height: 48px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            flex-shrink: 0;
+        }
+
+        .content-padding {
+            padding: 3rem 1.5rem;
+        }
+
+        @media (min-width: 768px) {
+            .min-vh-md-100 {
+                min-height: 100vh;
+            }
+
+            .content-padding {
+                padding: 5rem;
+            }
+        }
+        
+        .navbar {
+            border-bottom: 1px solid #dee2e6;
+        }
+
+        .navbar-brand {
+            font-weight: 700;
+        }
+
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-white d-md-none">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">Logo</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Features</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Pricing</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container-fluid g-0">
+        <div class="row g-0">
+
+            <div class="col-md-6 order-1 order-md-1 bg-primary-custom text-white">
+                <div class="d-flex flex-column justify-content-center min-vh-md-100 content-padding">
+                    
+                    <h6 class="text-white-50 d-none d-md-block mb-4">Features 37</h6>
+                    
+                    <h1 class="display-3 mb-3">Proin facilisis risus mus a.</h1>
+                    
+                    <p class="fs-5 text-white-subtle mb-5">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Dignissim sit commodo nisl faucibus felis amet
+                    </p>
+
+                    <div class="d-flex align-items-center mb-4">
+                        <div class="icon-wrapper bg-icon-trans-white">
+                            <i class="fa-solid fa-search fs-5" aria-hidden="true"></i>
+                        </div>
+                        <p class="mb-0 fs-6 fw-medium ms-3">Amet vitae pellentesque iaculis metus est.</p>
+                    </div>
+                    
+                    <div class="d-flex align-items-center">
+                        <div class="icon-wrapper bg-icon-trans-white">
+                            <i class="fa-solid fa-lock fs-5" aria-hidden="true"></i>
+                        </div>
+                        <p class="mb-0 fs-6 fw-medium ms-3">Orci nunc eu cras amet cursus leo in elit.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 order-2 order-md-2 bg-white">
+                <div class="d-flex flex-column justify-content-center min-vh-md-100 content-padding">
+
+                    <div class="d-flex justify-content-between align-items-center mb-5">
+                        <h6 class="text-muted d-md-none mb-0">Gallery 50</h6>
+                        
+                        <div class="ms-auto d-none d-md-block">
+                            <i class="fa-solid fa-expand-arrows-alt fs-4 text-muted" aria-hidden="true"></i>
+                        </div>
+                    </div>
+
+                    <div class="d-flex align-items-start mb-5">
+                        <div class="icon-wrapper bg-icon-light-blue">
+                            <i class="fa-solid fa-clipboard-list fs-5 text-primary-custom" aria-hidden="true"></i>
+                        </div>
+                        <div class="flex-grow-1 ms-3">
+                            <h5 class="fw-bold mb-2">Feature</h5>
+                            <p class="text-muted mb-0">
+                                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sit tellus dolor dictum ut tellus proin. Arcu in sed vitae aliquet lobortis.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="d-flex align-items-start mb-5">
+                        <div class="icon-wrapper bg-icon-light-blue">
+                            <i class="fa-solid fa-clipboard-list fs-5 text-primary-custom" aria-hidden="true"></i>
+                        </div>
+                        <div class="flex-grow-1 ms-3">
+                            <h5 class="fw-bold mb-2">Feature</h5>
+                            <p class="text-muted mb-0">
+                                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fermentum et turpis dignissim at sit interdum dignissim.
+                            </D>
+                        </div>
+                    </div>
+
+                    <div class="d-flex align-items-start">
+                        <div class="icon-wrapper bg-icon-light-blue">
+                            <i class="fa-solid fa-clipboard-list fs-5 text-primary-custom" aria-hidden="true"></i>
+                        </div>
+                        <div class="flex-grow-1 ms-3">
+                            <h5 class="fw-bold mb-2">Feature</h5>
+                            <p class="text-muted mb-0">
+                                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fermentum et turpis dignissim at sit interdum dignissim.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" xintegrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+</body>
+</html>
+
